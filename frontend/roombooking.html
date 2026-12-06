@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a room | UH Sugar Land Student Center</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script><script src="booking.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="bar wrap">
+    <a class="brand" href="index.html"><span class="uh" aria-hidden="true">UH</span><span>Student Center<small>UH SUGAR LAND</small></span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="roombooking.html" aria-current="page">Book a room</a><a href="FAQ.html">FAQ</a><a href="reference.html">References</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <section class="intro"><p class="eyebrow"><i></i> ROOM RESERVATIONS</p><h1>Book a room<span class="red">.</span></h1><p class="lede">Choose a space and reserve a one-hour session. All times are local to Sugar Land.</p></section>
+    <noscript>Enable JavaScript to check room availability and submit a reservation.</noscript>
+    <div class="booking-layout"><aside><h2>Room directory</h2><div id="directory"></div></aside>
+    <div><form id="booking"><fieldset id="fields" disabled><legend>Reservation details</legend>
+      <label for="room">Room</label><select id="room" name="roomId" required><option value="">Select a room</option></select>
+      <div class="pair"><div><label for="date">Date</label><input type="date" id="date" name="date" required></div>
+      <div><label for="time">Start time</label><select id="time" name="time" disabled required><option value="">Select room and date</option></select></div></div>
+      <p id="availability" role="status"></p>
+      <label for="attendees">Number of people</label><input id="attendees" name="attendees" type="number" min="1" step="1" value="1" required>
+      <label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="80" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      <button class="button" id="reserve" disabled>Reserve room</button></fieldset></form>
+      <div id="result" role="status" tabindex="-1"></div><button type="button" class="text-link" id="retry" hidden>Try again</button>
+    </div></div>
+</main>
+  <footer><div class="wrap foot"><span>UH Sugar Land Student Center</span><span>CIS 2336 · Student project</span></div></footer>
+</body>
+</html>
